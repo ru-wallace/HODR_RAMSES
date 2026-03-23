@@ -1,0 +1,12 @@
+[Unit]
+Description=RAMSES Service
+After=hodr.service
+
+[Service]
+Type=simple
+ExecStart=%h/RAMSES2/monitor.sh
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=default.target
